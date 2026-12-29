@@ -1,0 +1,24 @@
+Wifi Pie Simulator — Signature database
+20 stored records
+Wi-Fi PIE Simulator - definition and scope
+Wi-Fi PIE Simulator - inputs and outputs
+Wi-Fi PIE Simulator - core algorithm
+Wi-Fi PIE Simulator - data structures
+Wi-Fi PIE Simulator - interfaces and protocols
+Wi-Fi PIE Simulator - deterministic test
+Wi-Fi PIE Simulator - works-or-not criterion
+Wi-Fi PIE Simulator - substitute simulator
+Wi-Fi PIE Simulator - benchmark against plain baseline
+Wi-Fi PIE Simulator - failure modes
+Wi-Fi PIE Simulator - safety and boundaries
+Wi-Fi PIE Simulator - accessibility plain version
+Wi-Fi PIE Simulator - privacy design
+Wi-Fi PIE Simulator - provenance and Signature ID
+Wi-Fi PIE Simulator - generator option space
+Wi-Fi PIE Simulator - website and AI behavior
+Wi-Fi PIE Simulator - calculator design
+Wi-Fi PIE Simulator - patent/spec draft points
+Wi-Fi PIE Simulator - gap evidence in manifest
+Wi-Fi PIE Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

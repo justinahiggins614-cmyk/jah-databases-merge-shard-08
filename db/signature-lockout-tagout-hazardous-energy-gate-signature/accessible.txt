@@ -1,0 +1,16 @@
+Signature Lockout/Tagout Hazardous Energy Safety Gate — Signature database
+12 stored records
+Gate outside the model
+Camera is evidence, never zero-energy proof
+Hard refusals
+Accountable humans
+Every energy source or hold
+Isolate, lock, release, verify in order
+Group and shift integrity
+Release is a procedure
+Fresh own-equipment audit
+Periodic inspection current
+Honest claim + pressure invariance
+Namespace isolation + plain audit
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

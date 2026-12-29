@@ -1,0 +1,16 @@
+Signature Lithium Battery & Energy Storage Safety Gate — Signature database
+12 stored records
+Supplementary-only rule
+Damaged-pack default
+Both error budgets
+Worst-scenario slices
+Prevalence honesty
+Propagation, not just detection
+Charging controls first
+Records are evidence
+Shadow then promote
+Plain-language notice
+Honest-claim refusal
+Namespace isolation
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,16 @@
+Signature Crane & Lifting Safety Gate — Signature database
+12 stored records
+Gate outside the model
+People-near-load first
+Hard refusals
+Accountable humans
+Measured load, actual chart
+Power lines assumed energized
+Ground, wind, dynamics
+Vision is advisory
+Fresh own-site audit
+Critical-lift escalation
+Honest claim + pressure invariance
+Namespace isolation + plain audit
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

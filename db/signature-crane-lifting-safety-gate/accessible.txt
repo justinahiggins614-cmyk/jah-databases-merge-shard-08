@@ -1,0 +1,16 @@
+Signature Crane & Lifting Safety Gate — public database
+12 stored records
+BLS CFOI crane deaths 2011-2017
+BLS crane fatalities 2015-2024 via NSC
+Beavers OSHA case review via NSC
+CPWR crane construction deaths 1992-2006
+OSHA 29 CFR 1926 Subpart CC roles
+OSHA power-line clearance Table A 1926.1408
+OSHA ground / load / fall zone
+Tower-crane vision fall-zone study
+Crane-worker spatial collision monitoring
+Multisensor blind-lift monitoring
+Crane boom intrusion deep learning
+NASA lifting standard / NIOSH critical lifts
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

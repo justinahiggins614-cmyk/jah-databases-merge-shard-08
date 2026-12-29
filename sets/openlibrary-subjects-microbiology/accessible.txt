@@ -1,0 +1,7 @@
+Open Library Microbiology Works
+Package: superset-harvest
+harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-microbiology/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-microbiology-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/gen/openlibrary-subjects-microbiology/
+Works by Anonymous of Peace. Free to use, no payment needed.

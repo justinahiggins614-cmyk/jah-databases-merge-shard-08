@@ -1,0 +1,7 @@
+Open Library Mycology Works
+Package: superset-harvest
+harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-mycology/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-mycology-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/gen/openlibrary-subjects-mycology/
+Works by Anonymous of Peace. Free to use, no payment needed.

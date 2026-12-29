@@ -1,0 +1,24 @@
+Wifi Hfsc Simulator — Signature database
+20 stored records
+Wi-Fi HFSC Simulator - definition and scope
+Wi-Fi HFSC Simulator - inputs and outputs
+Wi-Fi HFSC Simulator - core algorithm
+Wi-Fi HFSC Simulator - data structures
+Wi-Fi HFSC Simulator - interfaces and protocols
+Wi-Fi HFSC Simulator - deterministic test
+Wi-Fi HFSC Simulator - works-or-not criterion
+Wi-Fi HFSC Simulator - substitute simulator
+Wi-Fi HFSC Simulator - benchmark against plain baseline
+Wi-Fi HFSC Simulator - failure modes
+Wi-Fi HFSC Simulator - safety and boundaries
+Wi-Fi HFSC Simulator - accessibility plain version
+Wi-Fi HFSC Simulator - privacy design
+Wi-Fi HFSC Simulator - provenance and Signature ID
+Wi-Fi HFSC Simulator - generator option space
+Wi-Fi HFSC Simulator - website and AI behavior
+Wi-Fi HFSC Simulator - calculator design
+Wi-Fi HFSC Simulator - patent/spec draft points
+Wi-Fi HFSC Simulator - gap evidence in manifest
+Wi-Fi HFSC Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

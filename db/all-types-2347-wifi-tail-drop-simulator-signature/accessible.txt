@@ -1,0 +1,24 @@
+Wifi Tail Drop Simulator — Signature database
+20 stored records
+Wi-Fi Tail Drop Simulator - definition and scope
+Wi-Fi Tail Drop Simulator - inputs and outputs
+Wi-Fi Tail Drop Simulator - core algorithm
+Wi-Fi Tail Drop Simulator - data structures
+Wi-Fi Tail Drop Simulator - interfaces and protocols
+Wi-Fi Tail Drop Simulator - deterministic test
+Wi-Fi Tail Drop Simulator - works-or-not criterion
+Wi-Fi Tail Drop Simulator - substitute simulator
+Wi-Fi Tail Drop Simulator - benchmark against plain baseline
+Wi-Fi Tail Drop Simulator - failure modes
+Wi-Fi Tail Drop Simulator - safety and boundaries
+Wi-Fi Tail Drop Simulator - accessibility plain version
+Wi-Fi Tail Drop Simulator - privacy design
+Wi-Fi Tail Drop Simulator - provenance and Signature ID
+Wi-Fi Tail Drop Simulator - generator option space
+Wi-Fi Tail Drop Simulator - website and AI behavior
+Wi-Fi Tail Drop Simulator - calculator design
+Wi-Fi Tail Drop Simulator - patent/spec draft points
+Wi-Fi Tail Drop Simulator - gap evidence in manifest
+Wi-Fi Tail Drop Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

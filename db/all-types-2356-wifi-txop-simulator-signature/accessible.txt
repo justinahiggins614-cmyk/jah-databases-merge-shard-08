@@ -1,0 +1,24 @@
+Wifi Txop Simulator — Signature database
+20 stored records
+Wi-Fi TXOP Simulator - definition and scope
+Wi-Fi TXOP Simulator - inputs and outputs
+Wi-Fi TXOP Simulator - core algorithm
+Wi-Fi TXOP Simulator - data structures
+Wi-Fi TXOP Simulator - interfaces and protocols
+Wi-Fi TXOP Simulator - deterministic test
+Wi-Fi TXOP Simulator - works-or-not criterion
+Wi-Fi TXOP Simulator - substitute simulator
+Wi-Fi TXOP Simulator - benchmark against plain baseline
+Wi-Fi TXOP Simulator - failure modes
+Wi-Fi TXOP Simulator - safety and boundaries
+Wi-Fi TXOP Simulator - accessibility plain version
+Wi-Fi TXOP Simulator - privacy design
+Wi-Fi TXOP Simulator - provenance and Signature ID
+Wi-Fi TXOP Simulator - generator option space
+Wi-Fi TXOP Simulator - website and AI behavior
+Wi-Fi TXOP Simulator - calculator design
+Wi-Fi TXOP Simulator - patent/spec draft points
+Wi-Fi TXOP Simulator - gap evidence in manifest
+Wi-Fi TXOP Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,16 @@
+Signature Elevator & Ride Safety Gate — Signature database
+12 stored records
+Supplementary-only rule
+Out-of-service default
+Both error budgets
+Worst-scenario slices
+Entrapment honesty
+Residential gap check
+Scope-labelled statistics
+Records are evidence
+Shadow then promote
+Plain-language notice
+Honest-claim refusal
+Namespace isolation
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

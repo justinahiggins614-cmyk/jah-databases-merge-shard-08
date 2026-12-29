@@ -1,0 +1,24 @@
+Wifi Flow Queue Simulator — Signature database
+20 stored records
+Wi-Fi Flow Queue Simulator - definition and scope
+Wi-Fi Flow Queue Simulator - inputs and outputs
+Wi-Fi Flow Queue Simulator - core algorithm
+Wi-Fi Flow Queue Simulator - data structures
+Wi-Fi Flow Queue Simulator - interfaces and protocols
+Wi-Fi Flow Queue Simulator - deterministic test
+Wi-Fi Flow Queue Simulator - works-or-not criterion
+Wi-Fi Flow Queue Simulator - substitute simulator
+Wi-Fi Flow Queue Simulator - benchmark against plain baseline
+Wi-Fi Flow Queue Simulator - failure modes
+Wi-Fi Flow Queue Simulator - safety and boundaries
+Wi-Fi Flow Queue Simulator - accessibility plain version
+Wi-Fi Flow Queue Simulator - privacy design
+Wi-Fi Flow Queue Simulator - provenance and Signature ID
+Wi-Fi Flow Queue Simulator - generator option space
+Wi-Fi Flow Queue Simulator - website and AI behavior
+Wi-Fi Flow Queue Simulator - calculator design
+Wi-Fi Flow Queue Simulator - patent/spec draft points
+Wi-Fi Flow Queue Simulator - gap evidence in manifest
+Wi-Fi Flow Queue Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

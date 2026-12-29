@@ -1,0 +1,24 @@
+Wifi Policer Simulator — public database
+20 stored records
+Wi-Fi Policer Simulator - definition and scope
+Wi-Fi Policer Simulator - inputs and outputs
+Wi-Fi Policer Simulator - core algorithm
+Wi-Fi Policer Simulator - data structures
+Wi-Fi Policer Simulator - interfaces and protocols
+Wi-Fi Policer Simulator - deterministic test
+Wi-Fi Policer Simulator - works-or-not criterion
+Wi-Fi Policer Simulator - substitute simulator
+Wi-Fi Policer Simulator - benchmark against plain baseline
+Wi-Fi Policer Simulator - failure modes
+Wi-Fi Policer Simulator - safety and boundaries
+Wi-Fi Policer Simulator - accessibility plain version
+Wi-Fi Policer Simulator - privacy design
+Wi-Fi Policer Simulator - provenance and Signature ID
+Wi-Fi Policer Simulator - generator option space
+Wi-Fi Policer Simulator - website and AI behavior
+Wi-Fi Policer Simulator - calculator design
+Wi-Fi Policer Simulator - patent/spec draft points
+Wi-Fi Policer Simulator - gap evidence in manifest
+Wi-Fi Policer Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

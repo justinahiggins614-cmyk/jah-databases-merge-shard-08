@@ -1,0 +1,8 @@
+{
+ "name": "Open Library Biochemistry Works public",
+ "short_name": "openlibrary-subjects-biochemistry",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

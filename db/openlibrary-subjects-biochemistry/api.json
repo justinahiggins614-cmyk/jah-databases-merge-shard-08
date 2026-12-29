@@ -1,0 +1,15 @@
+{
+ "slug": "openlibrary-subjects-biochemistry",
+ "set_slug": "openlibrary-subjects-biochemistry",
+ "edition": "public",
+ "package": "superset-harvest",
+ "record_count": 25,
+ "label": "harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held",
+ "data_shard": "data/shard-002.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-biochemistry/",
+ "url_2_0": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-biochemistry/v2/",
+ "url_phone": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-biochemistry/phone/",
+ "url_db_ai": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-biochemistry/ai/",
+ "url_generator": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/gen/openlibrary-subjects-biochemistry/",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

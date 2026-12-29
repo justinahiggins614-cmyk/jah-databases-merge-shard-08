@@ -1,0 +1,24 @@
+Wifi Fq Simulator — public database
+20 stored records
+Wi-Fi FQ Simulator - definition and scope
+Wi-Fi FQ Simulator - inputs and outputs
+Wi-Fi FQ Simulator - core algorithm
+Wi-Fi FQ Simulator - data structures
+Wi-Fi FQ Simulator - interfaces and protocols
+Wi-Fi FQ Simulator - deterministic test
+Wi-Fi FQ Simulator - works-or-not criterion
+Wi-Fi FQ Simulator - substitute simulator
+Wi-Fi FQ Simulator - benchmark against plain baseline
+Wi-Fi FQ Simulator - failure modes
+Wi-Fi FQ Simulator - safety and boundaries
+Wi-Fi FQ Simulator - accessibility plain version
+Wi-Fi FQ Simulator - privacy design
+Wi-Fi FQ Simulator - provenance and Signature ID
+Wi-Fi FQ Simulator - generator option space
+Wi-Fi FQ Simulator - website and AI behavior
+Wi-Fi FQ Simulator - calculator design
+Wi-Fi FQ Simulator - patent/spec draft points
+Wi-Fi FQ Simulator - gap evidence in manifest
+Wi-Fi FQ Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

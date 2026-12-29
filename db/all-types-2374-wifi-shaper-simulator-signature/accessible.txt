@@ -1,0 +1,24 @@
+Wifi Shaper Simulator — Signature database
+20 stored records
+Wi-Fi Shaper Simulator - definition and scope
+Wi-Fi Shaper Simulator - inputs and outputs
+Wi-Fi Shaper Simulator - core algorithm
+Wi-Fi Shaper Simulator - data structures
+Wi-Fi Shaper Simulator - interfaces and protocols
+Wi-Fi Shaper Simulator - deterministic test
+Wi-Fi Shaper Simulator - works-or-not criterion
+Wi-Fi Shaper Simulator - substitute simulator
+Wi-Fi Shaper Simulator - benchmark against plain baseline
+Wi-Fi Shaper Simulator - failure modes
+Wi-Fi Shaper Simulator - safety and boundaries
+Wi-Fi Shaper Simulator - accessibility plain version
+Wi-Fi Shaper Simulator - privacy design
+Wi-Fi Shaper Simulator - provenance and Signature ID
+Wi-Fi Shaper Simulator - generator option space
+Wi-Fi Shaper Simulator - website and AI behavior
+Wi-Fi Shaper Simulator - calculator design
+Wi-Fi Shaper Simulator - patent/spec draft points
+Wi-Fi Shaper Simulator - gap evidence in manifest
+Wi-Fi Shaper Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

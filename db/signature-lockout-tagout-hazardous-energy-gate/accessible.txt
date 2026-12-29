@@ -1,0 +1,16 @@
+Signature Lockout/Tagout Hazardous Energy Safety Gate — public database
+12 stored records
+OSHA 1910.147 scope
+OSHA prevention estimate, labelled
+UAW fatality study
+BLS running-equipment maintenance deaths
+Citations FY2025
+Program elements
+Application sequence
+Stored energy examples
+Group lockout and shift change
+Lock removal and release
+Vision AI limits
+Personnel-verification simulation
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

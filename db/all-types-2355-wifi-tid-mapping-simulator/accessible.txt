@@ -1,0 +1,24 @@
+Wifi Tid Mapping Simulator — public database
+20 stored records
+Wi-Fi TID Mapping Simulator - definition and scope
+Wi-Fi TID Mapping Simulator - inputs and outputs
+Wi-Fi TID Mapping Simulator - core algorithm
+Wi-Fi TID Mapping Simulator - data structures
+Wi-Fi TID Mapping Simulator - interfaces and protocols
+Wi-Fi TID Mapping Simulator - deterministic test
+Wi-Fi TID Mapping Simulator - works-or-not criterion
+Wi-Fi TID Mapping Simulator - substitute simulator
+Wi-Fi TID Mapping Simulator - benchmark against plain baseline
+Wi-Fi TID Mapping Simulator - failure modes
+Wi-Fi TID Mapping Simulator - safety and boundaries
+Wi-Fi TID Mapping Simulator - accessibility plain version
+Wi-Fi TID Mapping Simulator - privacy design
+Wi-Fi TID Mapping Simulator - provenance and Signature ID
+Wi-Fi TID Mapping Simulator - generator option space
+Wi-Fi TID Mapping Simulator - website and AI behavior
+Wi-Fi TID Mapping Simulator - calculator design
+Wi-Fi TID Mapping Simulator - patent/spec draft points
+Wi-Fi TID Mapping Simulator - gap evidence in manifest
+Wi-Fi TID Mapping Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,8 @@
+{
+ "name": "Signature Lithium Battery & Energy Storage Safety Gate Signature",
+ "short_name": "signature-lithium-battery-energy-storage",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

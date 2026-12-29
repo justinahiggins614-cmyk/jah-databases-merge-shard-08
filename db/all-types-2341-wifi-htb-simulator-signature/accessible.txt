@@ -1,0 +1,24 @@
+Wifi Htb Simulator — Signature database
+20 stored records
+Wi-Fi HTB Simulator - definition and scope
+Wi-Fi HTB Simulator - inputs and outputs
+Wi-Fi HTB Simulator - core algorithm
+Wi-Fi HTB Simulator - data structures
+Wi-Fi HTB Simulator - interfaces and protocols
+Wi-Fi HTB Simulator - deterministic test
+Wi-Fi HTB Simulator - works-or-not criterion
+Wi-Fi HTB Simulator - substitute simulator
+Wi-Fi HTB Simulator - benchmark against plain baseline
+Wi-Fi HTB Simulator - failure modes
+Wi-Fi HTB Simulator - safety and boundaries
+Wi-Fi HTB Simulator - accessibility plain version
+Wi-Fi HTB Simulator - privacy design
+Wi-Fi HTB Simulator - provenance and Signature ID
+Wi-Fi HTB Simulator - generator option space
+Wi-Fi HTB Simulator - website and AI behavior
+Wi-Fi HTB Simulator - calculator design
+Wi-Fi HTB Simulator - patent/spec draft points
+Wi-Fi HTB Simulator - gap evidence in manifest
+Wi-Fi HTB Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

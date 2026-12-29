@@ -1,0 +1,16 @@
+Signature Confined Space Entry Safety Gate — public database
+12 stored records
+BLS confined-space deaths 2011-2018
+NIOSH rescuer pattern 1986
+Inhalation gases BLS 2011-2018
+Written procedures gap
+OSHA 1910.146 permit triggers
+Hazardous atmosphere thresholds
+Testing order
+Attendant and retrieval
+Construction Subpart AA
+Helmet gas monitoring study 2023
+Layered sampling / digital twin proposals
+Robot-first inspection public
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

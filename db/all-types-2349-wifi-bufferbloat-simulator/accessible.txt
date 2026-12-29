@@ -1,0 +1,24 @@
+Wifi Bufferbloat Simulator — public database
+20 stored records
+Wi-Fi Bufferbloat Simulator - definition and scope
+Wi-Fi Bufferbloat Simulator - inputs and outputs
+Wi-Fi Bufferbloat Simulator - core algorithm
+Wi-Fi Bufferbloat Simulator - data structures
+Wi-Fi Bufferbloat Simulator - interfaces and protocols
+Wi-Fi Bufferbloat Simulator - deterministic test
+Wi-Fi Bufferbloat Simulator - works-or-not criterion
+Wi-Fi Bufferbloat Simulator - substitute simulator
+Wi-Fi Bufferbloat Simulator - benchmark against plain baseline
+Wi-Fi Bufferbloat Simulator - failure modes
+Wi-Fi Bufferbloat Simulator - safety and boundaries
+Wi-Fi Bufferbloat Simulator - accessibility plain version
+Wi-Fi Bufferbloat Simulator - privacy design
+Wi-Fi Bufferbloat Simulator - provenance and Signature ID
+Wi-Fi Bufferbloat Simulator - generator option space
+Wi-Fi Bufferbloat Simulator - website and AI behavior
+Wi-Fi Bufferbloat Simulator - calculator design
+Wi-Fi Bufferbloat Simulator - patent/spec draft points
+Wi-Fi Bufferbloat Simulator - gap evidence in manifest
+Wi-Fi Bufferbloat Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,16 @@
+Signature Lithium Battery & Energy Storage Safety Gate — public database
+12 stored records
+Micromobility battery incidents (CPSC proposed rule, reported)
+Battery-fire deaths by device (CPSC staff report Apr 2026, reported)
+Charging and homemade packs (CPSC investigations, reported)
+New York City trend (FDNY, reported)
+Certification standards (UL/CPSC, reported)
+Stationary storage: UL 9540 / UL 9540A / NFPA 855 (UL, reported)
+NASA propagation-resistant design (public release)
+BMS fault classification (IIETA 2026, authors)
+Thermal-runaway forecasting (preprint/authors)
+Temperature-only detection (SPIE 2026, authors)
+Seconds-ahead warning (World Electric Vehicle Journal 2026, authors)
+Protection is layered
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

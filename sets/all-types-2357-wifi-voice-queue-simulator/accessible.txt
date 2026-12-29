@@ -1,0 +1,7 @@
+Wifi Voice Queue Simulator
+Package: all-types
+generated design study, labeled generated; synthetic records only
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/all-types-2357-wifi-voice-queue-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/all-types-2357-wifi-voice-queue-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/gen/all-types-2357-wifi-voice-queue-simulator/
+Works by Anonymous of Peace. Free to use, no payment needed.

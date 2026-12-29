@@ -1,0 +1,24 @@
+Wifi Per Station Queue Simulator — Signature database
+20 stored records
+Wi-Fi Per Station Queue Simulator - definition and scope
+Wi-Fi Per Station Queue Simulator - inputs and outputs
+Wi-Fi Per Station Queue Simulator - core algorithm
+Wi-Fi Per Station Queue Simulator - data structures
+Wi-Fi Per Station Queue Simulator - interfaces and protocols
+Wi-Fi Per Station Queue Simulator - deterministic test
+Wi-Fi Per Station Queue Simulator - works-or-not criterion
+Wi-Fi Per Station Queue Simulator - substitute simulator
+Wi-Fi Per Station Queue Simulator - benchmark against plain baseline
+Wi-Fi Per Station Queue Simulator - failure modes
+Wi-Fi Per Station Queue Simulator - safety and boundaries
+Wi-Fi Per Station Queue Simulator - accessibility plain version
+Wi-Fi Per Station Queue Simulator - privacy design
+Wi-Fi Per Station Queue Simulator - provenance and Signature ID
+Wi-Fi Per Station Queue Simulator - generator option space
+Wi-Fi Per Station Queue Simulator - website and AI behavior
+Wi-Fi Per Station Queue Simulator - calculator design
+Wi-Fi Per Station Queue Simulator - patent/spec draft points
+Wi-Fi Per Station Queue Simulator - gap evidence in manifest
+Wi-Fi Per Station Queue Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

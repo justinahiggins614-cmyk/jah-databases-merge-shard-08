@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Leaky Bucket Simulator public",
+ "short_name": "all-types-2372-wifi-leaky-bucket-simulat",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

@@ -1,0 +1,16 @@
+Signature Elevator & Ride Safety Gate — public database
+12 stored records
+Elevator/escalator deaths and serious injuries (CPWR analysis of BLS/CPSC, reported)
+Workers bear half the deaths (CPWR, reported)
+Escalator injury pattern (CPSC via CPWR, reported)
+Residential elevator door gap (CPSC, reported)
+Installed base and exposure (NEII fact sheet via secondary, reported)
+Fault-precursor prediction (PLOS ONE 2025, authors)
+Vendor predictive-maintenance claims (vendor-reported, secondary)
+Maintenance Control Program (ASME A17.1 8.6, reported)
+Amusement rides, industry survey (NSC for IAAPA 2024, reported)
+Amusement attractions, federal estimate (CPSC NEISS 2024, reported)
+Safety devices are the protection
+DARPA / NASA public pattern
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

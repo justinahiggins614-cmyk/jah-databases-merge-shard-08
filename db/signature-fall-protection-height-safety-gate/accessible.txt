@@ -1,0 +1,16 @@
+Signature Fall Protection & Working-at-Height Safety Gate — public database
+12 stored records
+OSHA Fall Prevention Campaign / BLS 2024
+OSHA 29 CFR 1926.501 duty
+CPWR fatal/nonfatal falls 2011-2022
+CPWR fatal falls from roofs
+CPWR roofer deaths 1992-1998
+NIOSH-cited survey no protection
+OSHA PFAS criteria 1926.502(d)
+Prompt rescue / suspension trauma
+Harness anchoring vision YOLO-ILB 2026
+Harness detection YOLOv5 study
+Edge PPE/fall detection KAIST thesis
+Harness segmentation CEMFormer
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "openlibrary-subjects-microbiology-signature",
+ "set_slug": "openlibrary-subjects-microbiology",
+ "edition": "Signature",
+ "package": "superset-harvest",
+ "record_count": 25,
+ "label": "harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held",
+ "data_shard": "data/shard-002.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-microbiology-signature/",
+ "url_2_0": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-microbiology-signature/v2/",
+ "url_phone": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-microbiology-signature/phone/",
+ "url_db_ai": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-microbiology-signature/ai/",
+ "url_generator": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/gen/openlibrary-subjects-microbiology/",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

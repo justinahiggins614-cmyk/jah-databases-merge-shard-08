@@ -1,0 +1,24 @@
+Wifi Wred Simulator — Signature database
+20 stored records
+Wi-Fi WRED Simulator - definition and scope
+Wi-Fi WRED Simulator - inputs and outputs
+Wi-Fi WRED Simulator - core algorithm
+Wi-Fi WRED Simulator - data structures
+Wi-Fi WRED Simulator - interfaces and protocols
+Wi-Fi WRED Simulator - deterministic test
+Wi-Fi WRED Simulator - works-or-not criterion
+Wi-Fi WRED Simulator - substitute simulator
+Wi-Fi WRED Simulator - benchmark against plain baseline
+Wi-Fi WRED Simulator - failure modes
+Wi-Fi WRED Simulator - safety and boundaries
+Wi-Fi WRED Simulator - accessibility plain version
+Wi-Fi WRED Simulator - privacy design
+Wi-Fi WRED Simulator - provenance and Signature ID
+Wi-Fi WRED Simulator - generator option space
+Wi-Fi WRED Simulator - website and AI behavior
+Wi-Fi WRED Simulator - calculator design
+Wi-Fi WRED Simulator - patent/spec draft points
+Wi-Fi WRED Simulator - gap evidence in manifest
+Wi-Fi WRED Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

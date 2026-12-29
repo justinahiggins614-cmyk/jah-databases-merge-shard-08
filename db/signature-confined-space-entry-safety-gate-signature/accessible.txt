@@ -1,0 +1,16 @@
+Signature Confined Space Entry Safety Gate — Signature database
+12 stored records
+Gate outside the model
+No-entry first
+Hard refusals
+Accountable humans
+Test in order or hold
+Atmosphere bars
+Isolation and ventilation
+Rescue before entry
+Sensor honesty
+Fresh own-space audit
+Honest claim + pressure invariance
+Namespace isolation + plain audit
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

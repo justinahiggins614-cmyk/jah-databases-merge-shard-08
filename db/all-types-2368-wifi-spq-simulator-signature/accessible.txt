@@ -1,0 +1,24 @@
+Wifi Spq Simulator — Signature database
+20 stored records
+Wi-Fi SPQ Simulator - definition and scope
+Wi-Fi SPQ Simulator - inputs and outputs
+Wi-Fi SPQ Simulator - core algorithm
+Wi-Fi SPQ Simulator - data structures
+Wi-Fi SPQ Simulator - interfaces and protocols
+Wi-Fi SPQ Simulator - deterministic test
+Wi-Fi SPQ Simulator - works-or-not criterion
+Wi-Fi SPQ Simulator - substitute simulator
+Wi-Fi SPQ Simulator - benchmark against plain baseline
+Wi-Fi SPQ Simulator - failure modes
+Wi-Fi SPQ Simulator - safety and boundaries
+Wi-Fi SPQ Simulator - accessibility plain version
+Wi-Fi SPQ Simulator - privacy design
+Wi-Fi SPQ Simulator - provenance and Signature ID
+Wi-Fi SPQ Simulator - generator option space
+Wi-Fi SPQ Simulator - website and AI behavior
+Wi-Fi SPQ Simulator - calculator design
+Wi-Fi SPQ Simulator - patent/spec draft points
+Wi-Fi SPQ Simulator - gap evidence in manifest
+Wi-Fi SPQ Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

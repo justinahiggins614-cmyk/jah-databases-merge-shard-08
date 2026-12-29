@@ -1,0 +1,24 @@
+Wifi Token Bucket Simulator — public database
+20 stored records
+Wi-Fi Token Bucket Simulator - definition and scope
+Wi-Fi Token Bucket Simulator - inputs and outputs
+Wi-Fi Token Bucket Simulator - core algorithm
+Wi-Fi Token Bucket Simulator - data structures
+Wi-Fi Token Bucket Simulator - interfaces and protocols
+Wi-Fi Token Bucket Simulator - deterministic test
+Wi-Fi Token Bucket Simulator - works-or-not criterion
+Wi-Fi Token Bucket Simulator - substitute simulator
+Wi-Fi Token Bucket Simulator - benchmark against plain baseline
+Wi-Fi Token Bucket Simulator - failure modes
+Wi-Fi Token Bucket Simulator - safety and boundaries
+Wi-Fi Token Bucket Simulator - accessibility plain version
+Wi-Fi Token Bucket Simulator - privacy design
+Wi-Fi Token Bucket Simulator - provenance and Signature ID
+Wi-Fi Token Bucket Simulator - generator option space
+Wi-Fi Token Bucket Simulator - website and AI behavior
+Wi-Fi Token Bucket Simulator - calculator design
+Wi-Fi Token Bucket Simulator - patent/spec draft points
+Wi-Fi Token Bucket Simulator - gap evidence in manifest
+Wi-Fi Token Bucket Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

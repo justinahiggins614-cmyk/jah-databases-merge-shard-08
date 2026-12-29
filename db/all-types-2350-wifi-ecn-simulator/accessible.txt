@@ -1,0 +1,24 @@
+Wifi Ecn Simulator — public database
+20 stored records
+Wi-Fi ECN Simulator - definition and scope
+Wi-Fi ECN Simulator - inputs and outputs
+Wi-Fi ECN Simulator - core algorithm
+Wi-Fi ECN Simulator - data structures
+Wi-Fi ECN Simulator - interfaces and protocols
+Wi-Fi ECN Simulator - deterministic test
+Wi-Fi ECN Simulator - works-or-not criterion
+Wi-Fi ECN Simulator - substitute simulator
+Wi-Fi ECN Simulator - benchmark against plain baseline
+Wi-Fi ECN Simulator - failure modes
+Wi-Fi ECN Simulator - safety and boundaries
+Wi-Fi ECN Simulator - accessibility plain version
+Wi-Fi ECN Simulator - privacy design
+Wi-Fi ECN Simulator - provenance and Signature ID
+Wi-Fi ECN Simulator - generator option space
+Wi-Fi ECN Simulator - website and AI behavior
+Wi-Fi ECN Simulator - calculator design
+Wi-Fi ECN Simulator - patent/spec draft points
+Wi-Fi ECN Simulator - gap evidence in manifest
+Wi-Fi ECN Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

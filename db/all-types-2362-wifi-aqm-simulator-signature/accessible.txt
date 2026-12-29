@@ -1,0 +1,24 @@
+Wifi Aqm Simulator — Signature database
+20 stored records
+Wi-Fi AQM Simulator - definition and scope
+Wi-Fi AQM Simulator - inputs and outputs
+Wi-Fi AQM Simulator - core algorithm
+Wi-Fi AQM Simulator - data structures
+Wi-Fi AQM Simulator - interfaces and protocols
+Wi-Fi AQM Simulator - deterministic test
+Wi-Fi AQM Simulator - works-or-not criterion
+Wi-Fi AQM Simulator - substitute simulator
+Wi-Fi AQM Simulator - benchmark against plain baseline
+Wi-Fi AQM Simulator - failure modes
+Wi-Fi AQM Simulator - safety and boundaries
+Wi-Fi AQM Simulator - accessibility plain version
+Wi-Fi AQM Simulator - privacy design
+Wi-Fi AQM Simulator - provenance and Signature ID
+Wi-Fi AQM Simulator - generator option space
+Wi-Fi AQM Simulator - website and AI behavior
+Wi-Fi AQM Simulator - calculator design
+Wi-Fi AQM Simulator - patent/spec draft points
+Wi-Fi AQM Simulator - gap evidence in manifest
+Wi-Fi AQM Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,29 @@
+Open Library Mycology Works — Signature database
+25 stored records
+Voyage autour du monde … pendant les années 1817, 1818, 1819 et 1820
+The biology of fungi
+Fungi
+Entangled Life
+Bacteriology illustrated
+al- ʻAbarāt
+An introduction to industrial mycology
+Ainsworth & Bisby's dictionary of the fungi
+Current Topics in Medical Mycology
+Building Mycology
+Genomics of plants and fungi
+Fungi
+The Fifth Kingdom
+Systema mycologicum
+Handbook of industrial mycology
+Gneisenau
+Practical mycology
+Fungal Genetics
+Scope monograph on human mycoses
+Introductory mycology
+Handbuch der technischen Mykologie
+Mycology
+Précis de mycologie
+Thesaurus litteraturae mycologicae et lichenologicae
+Techniques for the study of mycorrhiza
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

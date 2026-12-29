@@ -1,0 +1,24 @@
+Wifi Wrr Simulator — Signature database
+20 stored records
+Wi-Fi WRR Simulator - definition and scope
+Wi-Fi WRR Simulator - inputs and outputs
+Wi-Fi WRR Simulator - core algorithm
+Wi-Fi WRR Simulator - data structures
+Wi-Fi WRR Simulator - interfaces and protocols
+Wi-Fi WRR Simulator - deterministic test
+Wi-Fi WRR Simulator - works-or-not criterion
+Wi-Fi WRR Simulator - substitute simulator
+Wi-Fi WRR Simulator - benchmark against plain baseline
+Wi-Fi WRR Simulator - failure modes
+Wi-Fi WRR Simulator - safety and boundaries
+Wi-Fi WRR Simulator - accessibility plain version
+Wi-Fi WRR Simulator - privacy design
+Wi-Fi WRR Simulator - provenance and Signature ID
+Wi-Fi WRR Simulator - generator option space
+Wi-Fi WRR Simulator - website and AI behavior
+Wi-Fi WRR Simulator - calculator design
+Wi-Fi WRR Simulator - patent/spec draft points
+Wi-Fi WRR Simulator - gap evidence in manifest
+Wi-Fi WRR Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

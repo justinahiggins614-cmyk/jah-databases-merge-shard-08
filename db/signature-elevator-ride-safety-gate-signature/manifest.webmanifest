@@ -1,0 +1,8 @@
+{
+ "name": "Signature Elevator & Ride Safety Gate Signature",
+ "short_name": "signature-elevator-ride-safety-gate-sign",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

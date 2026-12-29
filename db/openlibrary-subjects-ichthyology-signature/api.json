@@ -1,0 +1,15 @@
+{
+ "slug": "openlibrary-subjects-ichthyology-signature",
+ "set_slug": "openlibrary-subjects-ichthyology",
+ "edition": "Signature",
+ "package": "superset-harvest",
+ "record_count": 25,
+ "label": "harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held",
+ "data_shard": "data/shard-002.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-ichthyology-signature/",
+ "url_2_0": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-ichthyology-signature/v2/",
+ "url_phone": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-ichthyology-signature/phone/",
+ "url_db_ai": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/db/openlibrary-subjects-ichthyology-signature/ai/",
+ "url_generator": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/gen/openlibrary-subjects-ichthyology/",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

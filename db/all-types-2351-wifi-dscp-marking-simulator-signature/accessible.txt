@@ -1,0 +1,24 @@
+Wifi Dscp Marking Simulator — Signature database
+20 stored records
+Wi-Fi DSCP Marking Simulator - definition and scope
+Wi-Fi DSCP Marking Simulator - inputs and outputs
+Wi-Fi DSCP Marking Simulator - core algorithm
+Wi-Fi DSCP Marking Simulator - data structures
+Wi-Fi DSCP Marking Simulator - interfaces and protocols
+Wi-Fi DSCP Marking Simulator - deterministic test
+Wi-Fi DSCP Marking Simulator - works-or-not criterion
+Wi-Fi DSCP Marking Simulator - substitute simulator
+Wi-Fi DSCP Marking Simulator - benchmark against plain baseline
+Wi-Fi DSCP Marking Simulator - failure modes
+Wi-Fi DSCP Marking Simulator - safety and boundaries
+Wi-Fi DSCP Marking Simulator - accessibility plain version
+Wi-Fi DSCP Marking Simulator - privacy design
+Wi-Fi DSCP Marking Simulator - provenance and Signature ID
+Wi-Fi DSCP Marking Simulator - generator option space
+Wi-Fi DSCP Marking Simulator - website and AI behavior
+Wi-Fi DSCP Marking Simulator - calculator design
+Wi-Fi DSCP Marking Simulator - patent/spec draft points
+Wi-Fi DSCP Marking Simulator - gap evidence in manifest
+Wi-Fi DSCP Marking Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-08/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.
